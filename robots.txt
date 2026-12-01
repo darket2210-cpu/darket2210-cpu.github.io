@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darket2210-cpu.github.io/sitemap.xml
