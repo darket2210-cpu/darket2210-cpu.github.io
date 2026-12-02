@@ -7,20 +7,27 @@
   <meta name="description" content="Edward León Bustamante, músico de Trujillo, Perú, conocido artísticamente como Edu Leon. Fundador de NERST, empresa de monitoreo y seguridad informática.">
   <meta name="author" content="Edward León Bustamante">
   <meta name="google-site-verification" content="L7VIniT9KduYVVQkXX6Q5eU5CzuLO9U7qdsAXD8kCqM" />
+  <meta name="theme-color" content="#0d0b09">
+  <link rel="canonical" href="https://darket2210-cpu.github.io/">
 
   <!-- Vista previa al compartir en redes -->
   <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://darket2210-cpu.github.io/">
   <meta property="og:title" content="Edward León Bustamante (Edu Leon)">
   <meta property="og:description" content="Música como Edu Leon y tecnología con NERST. Trujillo, Perú.">
-  <meta property="og:url" content="https://darket2210-cpu.github.io/">
-  <link rel="canonical" href="https://darket2210-cpu.github.io/">
+  <meta property="og:image" content="https://darket2210-cpu.github.io/foto.jpg">
   <meta property="og:locale" content="es_PE">
+  <meta name="twitter:card" content="summary">
 
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
 
   <!-- Datos para Google: le dice que "Edward León Bustamante" y "Edu Leon" son la misma persona.
-       COMPLETAR: pegar en "sameAs" las URL reales de tus perfiles y borrar las que no uses. -->
+       Cuando estén los enlaces reales de los perfiles, agregarlos en "sameAs": [...] -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,6 +35,8 @@
     "name": "Edward León Bustamante",
     "alternateName": ["Edu Leon", "Edward Leon Bustamante", "Edward León"],
     "description": "Músico de Trujillo, Perú, conocido artísticamente como Edu Leon. Fundador de NERST.",
+    "image": "https://darket2210-cpu.github.io/foto.jpg",
+    "url": "https://darket2210-cpu.github.io/",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Trujillo",
@@ -35,89 +44,136 @@
     },
     "jobTitle": "Fundador de NERST",
     "worksFor": { "@type": "Organization", "name": "NERST" },
-    "knowsAbout": ["Música", "Seguridad informática", "Monitoreo de infraestructura TI"],
-    "url": "https://darket2210-cpu.github.io/"
+    "knowsAbout": ["Música", "Seguridad informática", "Monitoreo de infraestructura TI"]
   }
   </script>
 </head>
 <body>
 
-  <header class="hero">
-    <!-- Coloca tu foto como "foto.jpg" en esta misma carpeta (cuadrada, mínimo 400x400). -->
-    <img class="avatar" src="foto.jpg" alt="Edward León Bustamante" width="160" height="160"
-         onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar avatar--iniciales',textContent:'EL'}))">
-    <h1>Edward León Bustamante</h1>
-    <p class="alias">Conocido en la música como <strong>Edu Leon</strong></p>
-    <p class="lugar">Trujillo, Perú</p>
-    <nav class="saltos">
+  <header class="barra">
+    <a class="marca" href="#inicio" aria-label="Inicio">EL<span>.</span></a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
       <a href="#musica">Música</a>
       <a href="#tecnologia">Tecnología</a>
     </nav>
   </header>
 
-  <main>
-    <section id="sobre-mi" class="bloque">
-      <h2>Sobre mí</h2>
-      <p>
-        Soy Edward León Bustamante, de Trujillo, Perú. Hago música bajo el nombre artístico
-        <strong>Edu Leon</strong> y trabajo en tecnología como fundador de <strong>NERST</strong>,
-        donde desarrollo soluciones de monitoreo y seguridad informática para empresas.
-      </p>
-      <!-- COMPLETAR (opcional): una o dos frases más sobre ti, tu historia o lo que te mueve. -->
-    </section>
+  <section id="inicio" class="portada">
+    <div class="halo halo--1" aria-hidden="true"></div>
+    <div class="halo halo--2" aria-hidden="true"></div>
 
-    <section id="musica" class="bloque">
-      <h2>Música · Edu Leon</h2>
-      <p>
-        Edu Leon es mi proyecto musical. Mis canciones están disponibles en las principales
-        plataformas de streaming.
-        <!-- COMPLETAR: tu estilo o género, p. ej. "Hago pop y baladas en español". -->
+    <div class="portada__texto revelar">
+      <p class="etiqueta">Música · Tecnología · Trujillo, Perú</p>
+      <h1>Edward<br>León <em>Bustamante</em></h1>
+      <p class="portada__alias">
+        En la música soy <strong>Edu Leon</strong>.
+        En tecnología, fundador de <strong>NERST</strong>.
       </p>
-
-      <!-- PENDIENTE: activar cuando estén los enlaces reales de los perfiles de artista.
-      <div class="botones">
-        <a class="boton spotify" href="URL-SPOTIFY" rel="me">Spotify</a>
-        <a class="boton youtube" href="URL-YOUTUBE" rel="me">YouTube</a>
-        <a class="boton apple" href="URL-APPLE-MUSIC" rel="me">Apple Music</a>
-        <a class="boton deezer" href="URL-DEEZER" rel="me">Deezer</a>
+      <div class="acciones">
+        <a class="btn btn--lleno" href="#musica">Escuchar a Edu Leon</a>
+        <a class="btn btn--borde" href="#tecnologia">Conocer NERST</a>
       </div>
-      -->
+    </div>
 
-      <!-- COMPLETAR: tus lanzamientos. Copia un <li> por canción o álbum.
-      <h3>Lanzamientos</h3>
-      <ul class="lanzamientos">
-        <li><strong>Nombre de la canción</strong> <span>2026 · Sencillo</span> <a href="ENLACE-SPOTIFY">Escuchar</a></li>
-      </ul>
-      -->
+    <figure class="portada__foto revelar">
+      <img src="foto-retrato.jpg" alt="Retrato de Edward León Bustamante (Edu Leon)" width="592" height="740">
+      <figcaption>
+        <span class="ecualizador" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        Edu Leon
+      </figcaption>
+    </figure>
+  </section>
+
+  <main>
+    <section id="sobre-mi" class="seccion revelar">
+      <p class="numero">01</p>
+      <div>
+        <h2>Sobre mí</h2>
+        <p class="destacado">
+          Soy Edward León Bustamante, de Trujillo, Perú. Hago música bajo el nombre artístico
+          <strong>Edu Leon</strong> y trabajo en tecnología como fundador de <strong>NERST</strong>,
+          donde desarrollo soluciones de monitoreo y seguridad informática para empresas.
+        </p>
+      </div>
     </section>
 
-    <section id="tecnologia" class="bloque">
-      <h2>Tecnología · NERST</h2>
-      <p>
-        Fundé <strong>NERST</strong>, donde creé <strong>POMSIE</strong> (Plataforma Operativa de
-        Monitoreo y Seguridad Informática Empresarial), que integra herramientas de monitoreo,
-        detección de intrusos y análisis de vulnerabilidades en un solo panel.
-      </p>
-      <p>Temas en los que trabajo: monitoreo de infraestructura, detección de amenazas y seguridad informática para empresas.</p>
-      <!-- COMPLETAR (opcional): enlace a la web de NERST o a tu LinkedIn.
-      <div class="botones"><a class="boton" href="URL-LINKEDIN" rel="me">LinkedIn</a></div>
-      -->
+    <section id="musica" class="seccion seccion--musica revelar">
+      <p class="numero">02</p>
+      <div>
+        <h2>Música <span class="sub">· Edu Leon</span></h2>
+        <p>
+          Edu Leon es mi proyecto musical. Mis canciones están disponibles en las principales
+          plataformas de streaming.
+        </p>
+
+        <div class="onda" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <!-- PENDIENTE: activar cuando estén los enlaces reales de los perfiles de artista.
+        <div class="acciones">
+          <a class="btn btn--spotify" href="URL-SPOTIFY" rel="me">Spotify</a>
+          <a class="btn btn--youtube" href="URL-YOUTUBE" rel="me">YouTube</a>
+          <a class="btn btn--borde" href="URL-APPLE-MUSIC" rel="me">Apple Music</a>
+          <a class="btn btn--borde" href="URL-DEEZER" rel="me">Deezer</a>
+        </div>
+        -->
+      </div>
     </section>
 
-    <!-- PENDIENTE: activar cuando estén los enlaces reales (y el enlace "Contacto" del menú).
-    <section id="contacto" class="bloque">
-      <h2>Contacto</h2>
-      <div class="botones">
-        <a class="boton" href="URL-INSTAGRAM" rel="me">Instagram</a>
-        <a class="boton" href="URL-TIKTOK" rel="me">TikTok</a>
+    <section id="tecnologia" class="seccion revelar">
+      <p class="numero">03</p>
+      <div>
+        <h2>Tecnología <span class="sub">· NERST</span></h2>
+        <p>
+          Fundé <strong>NERST</strong>, donde creé <strong>POMSIE</strong> (Plataforma Operativa de
+          Monitoreo y Seguridad Informática Empresarial), que integra herramientas de monitoreo,
+          detección de intrusos y análisis de vulnerabilidades en un solo panel.
+        </p>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+            <h3>Monitoreo</h3>
+            <p>Disponibilidad y salud de la infraestructura TI.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
+            <h3>Detección de amenazas</h3>
+            <p>Alertas de intrusos y actividad sospechosa.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <h3>Vulnerabilidades</h3>
+            <p>Análisis para encontrar y priorizar riesgos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIENTE: activar cuando estén los enlaces reales (y agregar "Contacto" al menú).
+    <section id="contacto" class="seccion revelar">
+      <p class="numero">04</p>
+      <div>
+        <h2>Contacto</h2>
+        <div class="acciones">
+          <a class="btn btn--borde" href="URL-INSTAGRAM" rel="me">Instagram</a>
+          <a class="btn btn--borde" href="URL-TIKTOK" rel="me">TikTok</a>
+        </div>
       </div>
     </section>
     -->
   </main>
 
-  <footer>
-    <p>© 2026 Edward León Bustamante · Edu Leon</p>
+  <footer class="pie">
+    <p class="pie__nombre">Edward León Bustamante <span>· Edu Leon</span></p>
+    <p>Trujillo, Perú · © 2026</p>
   </footer>
 
+  <script src="main.js?v=2" defer></script>
 </body>
 </html>
