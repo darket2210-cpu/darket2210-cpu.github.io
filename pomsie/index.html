@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POMSIE | Plataforma de Monitoreo y Seguridad Informática Empresarial · NERST · Edward León Bustamante</title>
+  <meta name="description" content="POMSIE, de NERST, creada por Edward León Bustamante: une Zabbix, Wazuh, Suricata, OpenVAS, GLPI y Uptime Kuma en un solo panel de monitoreo y seguridad, con alertas priorizadas, informes y asistente con IA.">
+  <meta name="author" content="Edward León Bustamante">
+  <meta name="theme-color" content="#0d0b09">
+  <link rel="canonical" href="https://darket2210-cpu.github.io/pomsie/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://darket2210-cpu.github.io/pomsie/">
+  <meta property="og:title" content="POMSIE · Monitoreo y seguridad informática en un solo panel">
+  <meta property="og:description" content="Plataforma de NERST que correlaciona Zabbix, Wazuh, Suricata, OpenVAS, GLPI y Uptime Kuma. Creada por Edward León Bustamante.">
+  <meta property="og:locale" content="es_PE">
+  <meta name="twitter:card" content="summary">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=5">
+
+  <!-- Datos para Google: el software, su versión y su autor (vinculado a la página personal). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "POMSIE",
+    "alternateName": "Plataforma Operativa de Monitoreo y Seguridad Informática Empresarial",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Windows, Linux",
+    "softwareVersion": "1.2.1",
+    "inLanguage": "es",
+    "url": "https://darket2210-cpu.github.io/pomsie/",
+    "description": "Plataforma que correlaciona Zabbix, Wazuh, Suricata, OpenVAS, GLPI y Uptime Kuma en un solo panel de monitoreo y seguridad, con alertas priorizadas, trazabilidad cruzada, informes en PDF y asistente con IA.",
+    "author": {
+      "@type": "Person",
+      "name": "Edward León Bustamante",
+      "url": "https://darket2210-cpu.github.io/"
+    },
+    "publisher": { "@type": "Organization", "name": "NERST" }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="barra">
+    <a class="marca" href="../" aria-label="Volver a la página de Edward León Bustamante">EL<span>.</span></a>
+    <nav>
+      <a href="#que-es">Qué es</a>
+      <a href="#estado">Estado</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="portada portada--proyecto">
+    <div class="halo halo--1" aria-hidden="true"></div>
+    <div class="halo halo--2" aria-hidden="true"></div>
+    <div class="revelar">
+      <p class="etiqueta">Un proyecto de NERST · Versión 1.2.1</p>
+      <h1>POM<em>SIE</em></h1>
+      <p class="portada__alias">
+        <strong>Plataforma Operativa de Monitoreo y Seguridad Informática Empresarial.</strong>
+        Un solo lugar para ver, priorizar y explicar todo lo que pasa en la infraestructura de tu empresa.
+      </p>
+      <div class="acciones">
+        <a class="btn btn--lleno" href="#contacto">Quiero conocer más</a>
+        <a class="btn btn--borde" href="#que-es">Ver cómo funciona</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- 01 -->
+    <section id="problema" class="seccion revelar">
+      <p class="numero">01</p>
+      <div>
+        <h2>El problema</h2>
+        <p class="destacado">
+          Herramientas potentes, pero desconectadas entre sí.
+        </p>
+        <p>
+          Es común que un equipo de TI ya tenga monitoreo, SIEM, detección de intrusos e inventario
+          funcionando por separado. El problema no es la falta de herramientas: es que nadie las mira juntas.
+        </p>
+        <div class="capacidades">
+          <div><h4>Consolas separadas</h4><p>Cada herramienta se revisa por su cuenta; nadie tiene el panorama completo sin abrir seis pestañas.</p></div>
+          <div><h4>Fatiga de alertas</h4><p>Cientos de eventos al día, la mayoría ruido conocido; el hallazgo real se pierde entre lo repetido.</p></div>
+          <div><h4>SIEM comercial, fuera de presupuesto</h4><p>Splunk, QRadar o Sentinel ofrecen esa vista unificada, pero a un costo que rara vez encaja.</p></div>
+          <div><h4>Gerencia sin visibilidad</h4><p>La información técnica no llega traducida a una pregunta simple: ¿estamos bien hoy o no?</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section id="que-es" class="seccion revelar">
+      <p class="numero">02</p>
+      <div>
+        <h2>La solución <span class="sub">· POMSIE</span></h2>
+        <p class="destacado">
+          POMSIE correlaciona lo que tus propias herramientas ya detectan.
+        </p>
+        <p>
+          No reemplaza nada de lo que ya tienes: se conecta a tus herramientas, cruza los datos por
+          activo, usuario e IP y presenta una sola cola de trabajo priorizada, con el nivel de
+          riesgo, los principales atacantes y el estado de los servicios visibles al primer vistazo.
+        </p>
+        <p class="chips__titulo">Se integra con</p>
+        <ul class="chips">
+          <li>Zabbix</li><li>Wazuh</li><li>Suricata</li><li>OpenVAS</li><li>GLPI</li><li>Uptime Kuma</li>
+        </ul>
+
+        <h3 class="subtitulo">Lo que incluye</h3>
+        <div class="capacidades">
+          <div><h4>Centro de alertas SOC</h4><p>Amenazas clasificadas por categoría real (fuerza bruta, movimiento lateral, escalación de privilegios) desde Wazuh y Suricata, con el ruido conocido ya filtrado.</p></div>
+          <div><h4>Trazabilidad cruzada</h4><p>Busca un usuario, equipo o IP y ve su actividad correlacionada entre las seis herramientas a la vez, incluido quién inició sesión por última vez en cada equipo.</p></div>
+          <div><h4>Ranking ejecutivo</h4><p>SLA real por aplicación crítica, con disponibilidad, caídas y latencia medidas, no estimadas.</p></div>
+          <div><h4>Orni, asistente con IA</h4><p>Explica en español simple qué significa un hallazgo técnico y qué acción tomar, con un clic. Es opcional.</p></div>
+          <div><h4>Informes ejecutivos</h4><p>Reportes en PDF con tablas y gráficos reales, listos para compartir con gerencia.</p></div>
+          <div><h4>Tu marca</h4><p>Nombre de tu organización, colores y logo: la plataforma se ve como tuya desde el primer ingreso.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section id="diferencias" class="seccion revelar">
+      <p class="numero">03</p>
+      <div>
+        <h2>Qué la diferencia</h2>
+        <p>Así se compara con seguir trabajando con herramientas sueltas o migrar a un SIEM comercial.</p>
+        <div class="tabla-envoltura">
+          <table class="comparativa">
+            <thead>
+              <tr><th></th><th>Herramientas sueltas</th><th class="col-pomsie">POMSIE</th><th>SIEM comercial</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Vista unificada de las 6 fuentes</td><td>No</td><td class="col-pomsie">Sí</td><td>Sí</td></tr>
+              <tr><td>Reemplaza lo que ya tienes</td><td>—</td><td class="col-pomsie">No, se integra</td><td>Con frecuencia</td></tr>
+              <tr><td>Tiempo de implementación</td><td>—</td><td class="col-pomsie">Días</td><td>Meses</td></tr>
+              <tr><td>Reducción de ruido</td><td>Manual</td><td class="col-pomsie">Incluida</td><td>Configuración compleja</td></tr>
+              <tr><td>Vista ejecutiva en español</td><td>No</td><td class="col-pomsie">Sí</td><td>Variable</td></tr>
+              <tr><td>Asistente con IA</td><td>No</td><td class="col-pomsie">Incluido</td><td>Complemento de pago</td></tr>
+              <tr><td>Costo de licencia</td><td>Bajo</td><td class="col-pomsie">Medio</td><td>Alto</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="nota">Comparación general de mercado con fines orientativos; no sustituye una cotización formal de cada proveedor.</p>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section id="implementacion" class="seccion revelar">
+      <p class="numero">04</p>
+      <div>
+        <h2>Implementación</h2>
+        <p class="destacado">Se instala dentro de tu propia red, sin exponerla a Internet.</p>
+        <p>
+          POMSIE corre en un servidor de tu empresa: los datos no salen de tu infraestructura, salvo
+          la explicación puntual de un hallazgo si activas el asistente con IA (opcional).
+        </p>
+        <ol class="pasos">
+          <li><strong>Instalación</strong>Paquete listo para Windows o Linux, accesible desde tu red interna.</li>
+          <li><strong>Conexión</strong>Se configuran las herramientas que ya tienes, sin migrar ni duplicar datos.</li>
+          <li><strong>Licencia</strong>Un código único por instalación; NERST emite la activación según el plan.</li>
+          <li><strong>Acompañamiento</strong>Guía paso a paso dentro de la plataforma para cada integración.</li>
+        </ol>
+
+        <h3 class="subtitulo">Planes</h3>
+        <div class="planes">
+          <div class="plan">
+            <h4>Demo</h4>
+            <p class="plan__duracion">10 días</p>
+            <ul><li>Todas las funciones activas</li><li>Hasta 6 integraciones reales</li><li>Sin compromiso</li></ul>
+          </div>
+          <div class="plan plan--recomendado">
+            <h4>Anual</h4>
+            <p class="plan__duracion">12 meses · recomendado</p>
+            <ul><li>Todas las funciones activas</li><li>Soporte y actualizaciones incluidas</li><li>Renovación con condiciones preferentes</li></ul>
+          </div>
+          <div class="plan">
+            <h4>Perpetua</h4>
+            <p class="plan__duracion">Pago único</p>
+            <ul><li>Licencia sin fecha de vencimiento</li><li>Actualizaciones del primer año incluidas</li><li>Soporte extendido opcional</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section id="estado" class="seccion revelar">
+      <p class="numero">05</p>
+      <div>
+        <h2>Estado del proyecto</h2>
+        <div class="estado">
+          <div class="estado__fila">
+            <span class="pildora pildora--ok">Versión 1.2.1</span>
+            <span class="pildora pildora--ok">En producción</span>
+            <span class="pildora">Implementación asistida</span>
+          </div>
+          <p>
+            POMSIE ya funciona sobre infraestructura real de una organización, con las seis
+            integraciones activas y sin datos de ejemplo: todo lo que muestra es real. Cada función
+            se valida contra sistemas reales antes de darse por lista.
+          </p>
+          <p class="estado__siguiente"><strong>Siguiente etapa:</strong> HTTPS integrado, restauración de respaldos desde la web y validación en Windows Server y Linux, para abrirla a más empresas.</p>
+        </div>
+
+        <h3 class="subtitulo">Quién está detrás</h3>
+        <p>
+          POMSIE es un desarrollo de <strong>NERST</strong>, creado por
+          <a href="../" class="enlace">Edward León Bustamante</a>, especializado en ciberseguridad y
+          monitoreo de infraestructura TI. El soporte es directo con quien construyó la plataforma,
+          sin mesa de ayuda intermediaria.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto-cta revelar">
+      <p class="etiqueta">Contacto</p>
+      <h2>¿Quieres conocer más sobre el proyecto?</h2>
+      <p>Escríbenos y coordinamos una demostración en vivo o un ambiente de evaluación de 10 días.</p>
+      <a class="correo" href="mailto:proyectos@nerstsac.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20POMSIE">proyectos@nerstsac.com</a>
+      <div class="acciones" style="justify-content:center">
+        <a class="btn btn--lleno" href="mailto:proyectos@nerstsac.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20POMSIE">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__nombre">POMSIE <span>· NERST</span></p>
+    <p>Creado por <a class="volver" href="../">Edward León Bustamante</a> · Perú · © 2026</p>
+  </footer>
+
+  <script src="../main.js?v=5" defer></script>
+</body>
+</html>
