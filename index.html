@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 
   <!-- Datos para Google: quién es, a qué se dedica y que "Edu Leon" es su nombre artístico.
        Cada perfil nuevo (LinkedIn, etc.) se agrega en "sameAs". -->
@@ -68,9 +68,9 @@
     <a class="marca" href="#inicio" aria-label="Inicio">EL<span>.</span></a>
     <nav>
       <a href="#sobre-mi">Sobre mí</a>
-      <a href="#experiencia">Trayectoria</a>
-      <a href="#ciberseguridad">Ciberseguridad</a>
-      <a href="#pomsie">POMSIE</a>
+      <a href="trayectoria/">Trayectoria</a>
+      <a href="ciberseguridad/">Ciberseguridad</a>
+      <a href="pomsie/">POMSIE</a>
     </nav>
   </header>
 
@@ -86,8 +86,8 @@
         de 12 años de experiencia. Fundador de <strong>NERST</strong> y creador de <strong>POMSIE</strong>.
       </p>
       <div class="acciones">
-        <a class="btn btn--lleno" href="#pomsie">Conocer POMSIE</a>
-        <a class="btn btn--borde" href="#ciberseguridad">Mi especialización</a>
+        <a class="btn btn--lleno" href="pomsie/">Conocer POMSIE</a>
+        <a class="btn btn--borde" href="ciberseguridad/">Mi especialización</a>
       </div>
     </div>
 
@@ -126,41 +126,15 @@
       <div>
         <h2>Trayectoria</h2>
         <p class="destacado">
-          Más de 12 años diseñando, operando y protegiendo infraestructura tecnológica: empecé en
-          proyectos de ingeniería y obra, y en los últimos años he estado al frente de áreas de
-          infraestructura y servicios TI.
+          Más de 12 años diseñando, operando y protegiendo infraestructura tecnológica, los últimos
+          al frente de áreas de infraestructura y servicios TI.
         </p>
-        <p>
-          Ese recorrido me llevó de mantener todo funcionando a cuidar que funcione de forma segura.
-          Algunos de los proyectos que he liderado, incluido el servicio integral de infraestructura
-          para una empresa pública con más de una decena de sedes:
-        </p>
-
-        <div class="proyectos">
-          <article>
-            <h3>Monitoreo NOC / SOC</h3>
-            <p>Vigilancia continua con Wazuh, Zabbix, Suricata y Uptime Kuma, e informes ejecutivos de ciberseguridad y continuidad operativa.</p>
-          </article>
-          <article>
-            <h3>Intranet con inicio de sesión único</h3>
-            <p>Portal corporativo con Kerberos y Active Directory, proxy inverso, cifrado TLS y trazabilidad de accesos, sobre open source.</p>
-          </article>
-          <article>
-            <h3>Correo seguro en la nube</h3>
-            <p>Migración a Microsoft 365 con políticas DLP, ATP y MFA, y protección antispam con Microsoft Defender.</p>
-          </article>
-          <article>
-            <h3>Aplicaciones centralizadas</h3>
-            <p>Virtualización de aplicaciones cliente-servidor con RemoteApp, para un acceso unificado y más seguro desde cualquier sede.</p>
-          </article>
-          <article>
-            <h3>Recuperación ante fallas</h3>
-            <p>Rescate de un servidor crítico con falla de hardware a través de iLO y la SAN, sin pérdida de información.</p>
-          </article>
-          <article>
-            <h3>Gestión de riesgo tecnológico</h3>
-            <p>Evaluaciones de obsolescencia, de la red troncal y de dependencias entre aplicaciones, y respuesta a incidentes de acceso.</p>
-          </article>
+        <ul class="chips">
+          <li>Monitoreo NOC / SOC</li><li>Intranet con inicio de sesión único</li><li>Correo seguro en la nube</li>
+          <li>Aplicaciones centralizadas</li><li>Recuperación ante fallas</li><li>Gestión de riesgo tecnológico</li>
+        </ul>
+        <div class="acciones" style="margin-top:26px">
+          <a class="btn btn--borde" href="trayectoria/">Ver mi trayectoria →</a>
         </div>
       </div>
     </section>
@@ -170,94 +144,17 @@
       <p class="numero">03</p>
       <div>
         <h2>Especialización <span class="sub">· ciberseguridad</span></h2>
-        <p>
-          Mi formación combina el lado ofensivo (hacking ético y auditorías) con el defensivo
-          (detección y respuesta a incidentes) y la gestión de la seguridad de la información.
+        <p class="destacado">
+          Del lado ofensivo al defensivo: hacking ético y auditorías, detección y respuesta a
+          incidentes, y gestión de la seguridad de la información.
         </p>
-
-        <ul class="formacion">
-          <li class="formacion__item formacion__item--destacado">
-            <div>
-              <h3>Curso especializado en Hacking Ético y Ciberseguridad</h3>
-              <p>MINPE. Pentesting con Kali Linux, análisis y explotación de vulnerabilidades, Maltego, anonimato con Tor y redes.</p>
-            </div>
-          </li>
-          <li class="formacion__item formacion__item--destacado">
-            <div>
-              <h3>Análisis y Respuesta a Incidentes de Ciberseguridad con Wazuh</h3>
-              <p>Tecsup, 2026. Aprobado con nota 20/20.</p>
-            </div>
-          </li>
-          <li class="formacion__item">
-            <div>
-              <h3>Ethical hacking, preparación para el examen CEH Practical</h3>
-              <p>Udemy, 2024.</p>
-            </div>
-          </li>
-          <li class="formacion__item">
-            <div>
-              <h3>Curso completo de Ciberseguridad Defensiva</h3>
-              <p>Udemy, 2024.</p>
-            </div>
-          </li>
-          <li class="formacion__item">
-            <div>
-              <h3>Hacking WiFi profesional: auditorías de seguridad</h3>
-              <p>Udemy, 2024.</p>
-            </div>
-          </li>
-          <li class="formacion__item">
-            <div>
-              <h3>ISO/IEC 27001: implementando seguridad de la información</h3>
-              <p>Udemy, 2024.</p>
-            </div>
-          </li>
-          <li class="formacion__item">
-            <div>
-              <h3>Introducción a la Ciberseguridad</h3>
-              <p>Cisco Networking Academy · Universidad Tecnológica del Perú.</p>
-            </div>
-          </li>
+        <ul class="chips">
+          <li>Hacking ético y ciberseguridad (300 h)</li><li>Respuesta a incidentes con Wazuh</li>
+          <li>ISO/IEC 27001</li><li>Ciberseguridad defensiva</li><li>Cisco · FortiOS</li>
         </ul>
-
-        <h3 class="subtitulo">Stack profesional</h3>
-        <div class="stack">
-          <div class="stack__grupo">
-            <p class="chips__titulo">Monitoreo y seguridad</p>
-            <ul class="chips">
-              <li>Wazuh</li><li>Zabbix</li><li>Grafana</li><li>GLPI</li><li>Suricata</li><li>OpenVAS</li><li>Uptime Kuma</li>
-            </ul>
-          </div>
-          <div class="stack__grupo">
-            <p class="chips__titulo">Redes y firewall</p>
-            <ul class="chips">
-              <li>Cisco CCNA: Introducción a las redes</li><li>Cisco Packet Tracer</li><li>FortiOS Administrator</li>
-            </ul>
-          </div>
-          <div class="stack__grupo">
-            <p class="chips__titulo">Gestión de TI</p>
-            <ul class="chips">
-              <li>ITIL 4 (Sistemas UNI)</li><li>ISO/IEC 20000-1</li><li>ISO/IEC 27001</li><li>Gobierno del dato</li>
-            </ul>
-          </div>
-          <div class="stack__grupo">
-            <p class="chips__titulo">Infraestructura y nube</p>
-            <ul class="chips">
-              <li>Windows Server (Sistemas UNI)</li><li>Directivas de grupo (GPO)</li><li>Microsoft Azure (AZ-900)</li><li>AWS Solutions Architect</li><li>Docker</li><li>Nextcloud</li><li>Dell PowerEdge</li>
-            </ul>
-          </div>
-          <div class="stack__grupo">
-            <p class="chips__titulo">Desarrollo</p>
-            <ul class="chips">
-              <li>Python</li><li>Flask</li><li>PHP</li><li>SQLite</li>
-            </ul>
-          </div>
+        <div class="acciones" style="margin-top:26px">
+          <a class="btn btn--borde" href="ciberseguridad/">Ver especialización y stack →</a>
         </div>
-        <p class="nota">
-          Formación respaldada por certificados de Cisco Networking Academy, Tecsup, Sistemas UNI,
-          MINPE, Dell Technologies y Udemy. Los cursos de AWS, CCNA 200-301 y CEH son cursos
-          preparatorios, no las certificaciones oficiales.
-        </p>
       </div>
     </section>
 
@@ -378,6 +275,6 @@
     <p>Ciberseguridad y monitoreo TI · Perú · © 2026</p>
   </footer>
 
-  <script src="main.js?v=5" defer></script>
+  <script src="main.js?v=9" defer></script>
 </body>
 </html>

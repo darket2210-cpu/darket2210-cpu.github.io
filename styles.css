@@ -718,3 +718,45 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 .proyectos h3 { margin: 0 0 6px; font-size: 1.02rem; }
 .proyectos p { margin: 0; font-size: 0.93rem !important; }
 @media (max-width: 860px) { .proyectos { grid-template-columns: 1fr; } }
+
+/* ===================== Páginas internas ===================== */
+.portada--sub {
+  grid-template-columns: 1fr;
+  min-height: 58vh;
+  padding-bottom: 40px;
+  text-align: left;
+}
+.portada--sub h1 { font-size: clamp(3rem, 9vw, 6rem); margin-bottom: 18px; }
+.portada--sub .portada__alias { max-width: 52ch; margin-bottom: 0; }
+.barra nav a[aria-current="page"] { color: var(--acento); }
+
+.explora {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.explora__item {
+  position: relative;
+  display: block;
+  padding: 22px 22px 44px;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  background: var(--superficie);
+  text-decoration: none;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.explora__item:hover { border-color: rgba(233, 184, 114, 0.5); transform: translateY(-3px); }
+.explora__item h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 1.25rem; }
+.explora__item p { margin: 0; font-size: 0.92rem !important; }
+.explora__item span { position: absolute; right: 20px; bottom: 16px; color: var(--acento); font-size: 1.2rem; }
+
+@media (max-width: 860px) {
+  .portada--sub { text-align: left; }
+  .explora { grid-template-columns: 1fr; }
+}
+/* En celular se ven 3 enlaces (el primero lo cubre el logo) */
+@media (max-width: 480px) {
+  .barra nav a:nth-child(2) { display: inline; }
+  .barra nav { gap: 14px; }
+  .barra nav a { font-size: 0.8rem; }
+}
