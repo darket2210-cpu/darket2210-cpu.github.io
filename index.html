@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 
   <!-- Datos para Google: quién es, a qué se dedica y que "Edu Leon" es su nombre artístico.
        Cada perfil nuevo (LinkedIn, etc.) se agrega en "sameAs". -->
@@ -42,12 +42,18 @@
       "addressCountry": "PE"
     },
     "jobTitle": "Fundador de NERST",
-    "worksFor": { "@type": "Organization", "name": "NERST" },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "NERST",
+      "url": "https://nerstsac.com",
+      "email": "proyectos@nerstsac.com",
+      "description": "Empresa con más de 8 años en el mercado: implementación, integración, consultoría y mejora de infraestructura TI, networking, servidores, software a medida y validación de sistemas informáticos en empresas de manufactura."
+    },
     "knowsAbout": [
       "Ciberseguridad", "Hacking ético", "Respuesta a incidentes", "ISO/IEC 27001",
       "Monitoreo de infraestructura TI", "Redes Cisco", "FortiOS", "ITIL 4",
       "Zabbix", "Wazuh", "Suricata", "OpenVAS", "GLPI", "Grafana", "Uptime Kuma",
-      "Windows Server", "Microsoft Azure", "AWS", "Docker"
+      "Windows Server", "Microsoft Azure", "AWS", "Docker", "Networking", "Servidores", "Validación de sistemas informáticos"
     ],
     "sameAs": [
       "https://open.spotify.com/artist/7IIAGnhmGRbJg7bBYPJnF8",
@@ -126,7 +132,7 @@
             <p class="linea__fecha">Actualidad</p>
             <h3>Fundador</h3>
             <p class="linea__empresa">NERST</p>
-            <p>Desarrollo de <a class="enlace" href="pomsie/">POMSIE</a>, plataforma de monitoreo y seguridad informática empresarial, y servicios de ciberseguridad e infraestructura TI.</p>
+            <p>Empresa con más de 8 años en el mercado: implementación, integración, consultoría y mejora de infraestructura, networking, servidores, software a medida y validación de sistemas informáticos en manufactura. Creador de <a class="enlace" href="pomsie/">POMSIE</a>.</p>
           </li>
           <li class="linea__item">
             <p class="linea__fecha">Ago. 2024 — oct. 2026</p>
@@ -281,27 +287,48 @@
     <section id="nerst" class="seccion revelar">
       <p class="numero">04</p>
       <div>
-        <h2>Lo que hago <span class="sub">· NERST</span></h2>
+        <h2>NERST <span class="sub">· mi empresa</span></h2>
+        <p class="destacado">
+          Más de <strong>8 años en el mercado</strong> ayudando a empresas a implementar, integrar
+          y mejorar su tecnología.
+        </p>
         <p>
-          En NERST trabajo en tres frentes que se complementan: saber si todo está funcionando,
-          enterarse cuando algo sospechoso ocurre y encontrar los puntos débiles antes que otros.
+          En NERST brindamos servicios de implementación, integración y consultoría en
+          infraestructura TI, networking y servidores; desarrollamos soluciones de software a
+          medida, validamos sistemas informáticos en empresas de manufactura y creamos
+          <a class="enlace" href="pomsie/">POMSIE</a> para el monitoreo y la seguridad informática.
         </p>
 
-        <div class="tarjetas">
+        <div class="tarjetas tarjetas--6">
           <article class="tarjeta">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
-            <h3>Monitoreo</h3>
-            <p>Disponibilidad y salud de servidores, servicios y red.</p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>
+            <h3>Implementación e integración</h3>
+            <p>Puesta en marcha de plataformas y conexión entre los sistemas que la empresa ya usa.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+            <h3>Consultoría y mejora de infraestructura</h3>
+            <p>Diagnóstico, planes de renovación y mejora continua de la infraestructura TI.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
+            <h3>Networking y servidores</h3>
+            <p>Diseño, instalación y administración de redes, servidores y centros de datos.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14"/></svg>
+            <h3>Software a medida</h3>
+            <p>Soluciones desarrolladas para la necesidad específica de cada organización.</p>
+          </article>
+          <article class="tarjeta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg>
+            <h3>Validación de sistemas informáticos</h3>
+            <p>Validación de sistemas en empresas de manufactura.</p>
           </article>
           <article class="tarjeta">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
-            <h3>Detección de amenazas</h3>
-            <p>Alertas de intrusos y actividad sospechosa en la red y los equipos.</p>
-          </article>
-          <article class="tarjeta">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-            <h3>Vulnerabilidades</h3>
-            <p>Análisis para encontrar y priorizar riesgos de seguridad.</p>
+            <h3>Ciberseguridad y monitoreo</h3>
+            <p>Detección de amenazas, análisis de vulnerabilidades y monitoreo con POMSIE.</p>
           </article>
         </div>
       </div>

@@ -684,3 +684,5 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 @media (max-width: 480px) {
   .barra nav a:nth-child(2) { display: none; }
 }
+
+.tarjetas--6 .tarjeta h3 { line-height: 1.35; }
