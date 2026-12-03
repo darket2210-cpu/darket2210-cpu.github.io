@@ -686,3 +686,6 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 }
 
 .tarjetas--6 .tarjeta h3 { line-height: 1.35; }
+
+/* Formación sin columna de horas */
+.formacion__item { grid-template-columns: 1fr; }
