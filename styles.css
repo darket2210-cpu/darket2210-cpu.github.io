@@ -689,3 +689,32 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 
 /* Formación sin columna de horas */
 .formacion__item { grid-template-columns: 1fr; }
+
+/* Trayectoria: proyectos destacados */
+.proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+.proyectos article {
+  position: relative;
+  padding: 22px 22px 22px 26px;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  background: var(--superficie);
+  overflow: hidden;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.proyectos article::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 18px; bottom: 18px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to bottom, var(--acento), var(--acento-2));
+}
+.proyectos article:hover { border-color: rgba(233, 184, 114, 0.45); transform: translateY(-3px); }
+.proyectos h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.proyectos p { margin: 0; font-size: 0.93rem !important; }
+@media (max-width: 860px) { .proyectos { grid-template-columns: 1fr; } }

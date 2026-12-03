@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 
   <!-- Datos para Google: quién es, a qué se dedica y que "Edu Leon" es su nombre artístico.
        Cada perfil nuevo (LinkedIn, etc.) se agrega en "sameAs". -->
@@ -68,7 +68,7 @@
     <a class="marca" href="#inicio" aria-label="Inicio">EL<span>.</span></a>
     <nav>
       <a href="#sobre-mi">Sobre mí</a>
-      <a href="#experiencia">Experiencia</a>
+      <a href="#experiencia">Trayectoria</a>
       <a href="#ciberseguridad">Ciberseguridad</a>
       <a href="#pomsie">POMSIE</a>
     </nav>
@@ -124,35 +124,44 @@
     <section id="experiencia" class="seccion revelar">
       <p class="numero">02</p>
       <div>
-        <h2>Experiencia</h2>
-        <p>Más de 12 años en infraestructura y servicios TI, los últimos como jefe de área.</p>
+        <h2>Trayectoria</h2>
+        <p class="destacado">
+          Más de 12 años diseñando, operando y protegiendo infraestructura tecnológica: empecé en
+          proyectos de ingeniería y obra, y en los últimos años he estado al frente de áreas de
+          infraestructura y servicios TI.
+        </p>
+        <p>
+          Ese recorrido me llevó de mantener todo funcionando a cuidar que funcione de forma segura.
+          Algunos de los proyectos que he liderado, incluido el servicio integral de infraestructura
+          para una empresa pública con más de una decena de sedes:
+        </p>
 
-        <ol class="linea">
-          <li class="linea__item linea__item--actual">
-            <p class="linea__fecha">Actualidad</p>
-            <h3>Fundador</h3>
-            <p class="linea__empresa">NERST</p>
-            <p>Empresa con más de 8 años en el mercado: implementación, integración, consultoría y mejora de infraestructura, networking, servidores, software a medida y validación de sistemas informáticos en manufactura. Creador de <a class="enlace" href="pomsie/">POMSIE</a>.</p>
-          </li>
-          <li class="linea__item">
-            <p class="linea__fecha">Ago. 2024 — oct. 2026</p>
-            <h3>Jefe de Infraestructura y Servicios TI</h3>
-            <p class="linea__empresa">COMPURED S.A.C.</p>
-            <p>
-              Responsable del servicio de infraestructura y soporte in house para una empresa pública
-              de servicios de saneamiento: 385 equipos en 13 sedes, centro de datos, redes y nube.
-            </p>
-            <ul class="logros">
-              <li>Dirigí el monitoreo <strong>NOC/SOC</strong> con Wazuh, Zabbix, Suricata y Uptime Kuma, con informes ejecutivos mensuales de ciberseguridad y continuidad operativa (disponibilidad, MTTR/MTBF, matriz de riesgos).</li>
-              <li>Implementé el <strong>portal intranet corporativo</strong> con inicio de sesión único (Kerberos + Active Directory), proxy inverso, cifrado TLS y trazabilidad de accesos, sobre tecnologías open source.</li>
-              <li>Migré el correo institucional de Zimbra a <strong>Microsoft 365</strong>, con políticas de seguridad DLP, ATP y MFA, y luego la protección antispam a Microsoft Defender / EOP.</li>
-              <li>Centralicé y virtualicé las aplicaciones cliente-servidor con RemoteApp, para un acceso unificado y más seguro desde sedes y en remoto.</li>
-              <li>Recuperé un servidor blade con falla de hardware mediante iLO y la SAN por Fibre Channel, <strong>sin pérdida de información</strong>.</li>
-              <li>Elaboré evaluaciones de riesgo tecnológico: obsolescencia del centro de datos, estado del switch core, mapeo de aplicaciones publicadas y sus dependencias, e incidentes de acceso.</li>
-              <li>Conduje el cierre y la transferencia ordenada del servicio, incluido un procedimiento de borrado seguro de información.</li>
-            </ul>
-          </li>
-        </ol>
+        <div class="proyectos">
+          <article>
+            <h3>Monitoreo NOC / SOC</h3>
+            <p>Vigilancia continua con Wazuh, Zabbix, Suricata y Uptime Kuma, e informes ejecutivos de ciberseguridad y continuidad operativa.</p>
+          </article>
+          <article>
+            <h3>Intranet con inicio de sesión único</h3>
+            <p>Portal corporativo con Kerberos y Active Directory, proxy inverso, cifrado TLS y trazabilidad de accesos, sobre open source.</p>
+          </article>
+          <article>
+            <h3>Correo seguro en la nube</h3>
+            <p>Migración a Microsoft 365 con políticas DLP, ATP y MFA, y protección antispam con Microsoft Defender.</p>
+          </article>
+          <article>
+            <h3>Aplicaciones centralizadas</h3>
+            <p>Virtualización de aplicaciones cliente-servidor con RemoteApp, para un acceso unificado y más seguro desde cualquier sede.</p>
+          </article>
+          <article>
+            <h3>Recuperación ante fallas</h3>
+            <p>Rescate de un servidor crítico con falla de hardware a través de iLO y la SAN, sin pérdida de información.</p>
+          </article>
+          <article>
+            <h3>Gestión de riesgo tecnológico</h3>
+            <p>Evaluaciones de obsolescencia, de la red troncal y de dependencias entre aplicaciones, y respuesta a incidentes de acceso.</p>
+          </article>
+        </div>
       </div>
     </section>
 
