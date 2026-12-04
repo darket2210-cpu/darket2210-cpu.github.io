@@ -760,3 +760,14 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
   .barra nav { gap: 14px; }
   .barra nav a { font-size: 0.8rem; }
 }
+
+/* Nombre completo dentro del h1 de las subpaginas (Google lo usa como titulo) */
+.h1-nombre {
+  display: block;
+  font-family: var(--sans);
+  font-size: clamp(0.95rem, 2.2vw, 1.2rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--suave);
+  margin-bottom: 10px;
+}
