@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 
   <!-- Datos para Google: el software, su versión y su autor (vinculado a la página personal). -->
   <script type="application/ld+json">
@@ -54,6 +54,7 @@
       <a href="../trayectoria/">Trayectoria</a>
       <a href="../ciberseguridad/">Ciberseguridad</a>
       <a href="../pomsie/" aria-current="page">POMSIE</a>
+      <a href="../libro/">Libro</a>
     </nav>
   </header>
 
@@ -223,13 +224,29 @@
 
     <!-- Contacto -->
     <section id="contacto" class="contacto-cta revelar">
-      <p class="etiqueta">Contacto</p>
-      <h2>¿Quieres conocer más sobre el proyecto?</h2>
-      <p>Escríbenos y coordinamos una demostración en vivo o un ambiente de evaluación de 10 días.</p>
-      <a class="correo" href="mailto:proyectos@nerstsac.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20POMSIE">proyectos@nerstsac.com</a>
-      <div class="acciones" style="justify-content:center">
-        <a class="btn btn--lleno" href="mailto:proyectos@nerstsac.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20POMSIE">Escríbenos</a>
-      </div>
+      <p class="etiqueta">Demo · Actualizaciones · Colaboración</p>
+      <h2>¿Quieres saber más sobre POMSIE?</h2>
+      <p>Escríbeme aquí: te hago llegar una demo, te envío un resumen mensual de los avances del proyecto y, si quieres, colaboras con ideas o pruebas para seguir mejorándolo.</p>
+      <form class="formulario" action="https://formsubmit.co/proyectos@nerstsac.com" method="POST">
+        <input type="hidden" name="_subject" value="POMSIE · Nueva solicitud desde la web">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="https://darket2210-cpu.github.io/gracias/?de=pomsie">
+        <input type="hidden" name="Origen" value="Página de POMSIE">
+        <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Tu nombre<input type="text" name="Nombre" required autocomplete="name"></label>
+        <label>Tu correo<input type="email" name="email" required autocomplete="email"></label>
+        <label>Empresa u organización (opcional)<input type="text" name="Empresa" autocomplete="organization"></label>
+        <fieldset class="opciones">
+          <legend>Me interesa…</legend>
+          <label><input type="checkbox" name="Interes" value="Recibir una demo"> Recibir una demo</label>
+          <label><input type="checkbox" name="Interes" value="Actualizaciones mensuales del proyecto" checked> Actualizaciones mensuales del proyecto</label>
+          <label><input type="checkbox" name="Interes" value="Colaborar para mejorarlo"> Colaborar para mejorarlo</label>
+        </fieldset>
+        <label>Mensaje (opcional)<textarea name="Mensaje" placeholder="Cuéntame qué herramientas usas o qué te gustaría ver en POMSIE…"></textarea></label>
+        <button class="btn btn--lleno" type="submit">Enviar y suscribirme</button>
+        <p class="privacidad">También puedes escribir directo a <a class="enlace" href="mailto:proyectos@nerstsac.com?subject=Quiero%20conocer%20m%C3%A1s%20sobre%20POMSIE">proyectos@nerstsac.com</a>. Tus datos solo se usan para responderte y enviarte las actualizaciones.</p>
+      </form>
     </section>
   </main>
 

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gracias · Edward León Bustamante</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d0b09">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=11">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="../" aria-label="Inicio">EL<span>.</span></a>
+    <nav>
+      <a href="../">Inicio</a>
+      <a href="../pomsie/">POMSIE</a>
+      <a href="../libro/">Libro</a>
+    </nav>
+  </header>
+  <section class="portada portada--proyecto">
+    <div class="halo halo--1" aria-hidden="true"></div>
+    <div class="revelar">
+      <p class="etiqueta">Mensaje recibido</p>
+      <h1>¡Gracias<em>!</em></h1>
+      <p class="portada__alias" id="texto">Recibí tu mensaje. Te responderé muy pronto.</p>
+      <div class="acciones">
+        <a class="btn btn--lleno" id="volver" href="../">Volver al inicio</a>
+      </div>
+    </div>
+  </section>
+  <script>
+    var de = new URLSearchParams(location.search).get("de");
+    var t = document.getElementById("texto"), v = document.getElementById("volver");
+    if (de === "libro") { t.textContent = "Ya estás suscrito. Te escribiré cada vez que publique un nuevo capítulo de «Cuando la noche se vuelve día»."; v.href = "../libro/"; v.textContent = "Volver al libro"; }
+    if (de === "pomsie") { t.textContent = "Recibí tu solicitud sobre POMSIE. Te contactaré para la demo y te sumaré a las actualizaciones mensuales del proyecto."; v.href = "../pomsie/"; v.textContent = "Volver a POMSIE"; }
+  </script>
+  <script src="../main.js?v=9" defer></script>
+</body>
+</html>

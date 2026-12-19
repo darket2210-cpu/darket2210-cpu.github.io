@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
 
   <!-- Datos para Google: quién es, a qué se dedica y que "Edu Leon" es su nombre artístico.
        Cada perfil nuevo (LinkedIn, etc.) se agrega en "sameAs". -->
@@ -34,7 +34,7 @@
     "@type": "Person",
     "name": "Edward León Bustamante",
     "alternateName": ["Edward Leon Bustamante", "Edward León", "Edu Leon"],
-    "description": "Especializado en ciberseguridad y monitoreo de infraestructura TI. Fundador de NERST y creador de POMSIE. Perú.",
+    "description": "Especializado en ciberseguridad y monitoreo de infraestructura TI. Fundador de NERST y creador de POMSIE. Músico (Edu Leon) y autor de la novela «Cuando la noche se vuelve día». Perú.",
     "image": "https://darket2210-cpu.github.io/foto.jpg",
     "url": "https://darket2210-cpu.github.io/",
     "address": {
@@ -58,7 +58,12 @@
     "sameAs": [
       "https://open.spotify.com/artist/7IIAGnhmGRbJg7bBYPJnF8",
       "https://www.youtube.com/channel/UCFJsar7brUqg-bpvShlZmSA"
-    ]
+    ],
+    "subjectOf": {
+      "@type": "Book",
+      "name": "Cuando la noche se vuelve día",
+      "url": "https://darket2210-cpu.github.io/libro/"
+    }
   }
   </script>
 </head>
@@ -71,6 +76,7 @@
       <a href="trayectoria/">Trayectoria</a>
       <a href="ciberseguridad/">Ciberseguridad</a>
       <a href="pomsie/">POMSIE</a>
+      <a href="libro/">Libro</a>
     </nav>
   </header>
 
@@ -262,7 +268,16 @@
             canciones están en las plataformas de streaming.
           </p>
         </div>
+        <div class="hobby" style="margin-top:22px">
+          <svg class="icono-mini" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg>
+          <p>
+            También escribo. Estoy publicando por capítulos mi novela
+            <a class="enlace" href="libro/"><em>Cuando la noche se vuelve día</em></a>: un ingeniero
+            alcanzado por un rayo en un data center que despierta como testigo invisible de su propia infancia.
+          </p>
+        </div>
         <div class="acciones">
+          <a class="btn btn--lleno btn--chico" href="libro/">Leer el Capítulo I</a>
           <a class="btn btn--spotify btn--chico" href="https://open.spotify.com/artist/7IIAGnhmGRbJg7bBYPJnF8" rel="me noopener" target="_blank">Spotify</a>
           <a class="btn btn--youtube btn--chico" href="https://www.youtube.com/channel/UCFJsar7brUqg-bpvShlZmSA" rel="me noopener" target="_blank">YouTube</a>
         </div>
