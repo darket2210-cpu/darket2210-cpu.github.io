@@ -877,3 +877,22 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
   .aporte img { max-width: 260px; margin: 0 auto; }
   .niveles { grid-template-columns: 1fr; }
 }
+
+/* Epígrafe del libro */
+.lectura .epigrafe {
+  margin: 10px auto 48px;
+  max-width: 46ch;
+  text-align: center;
+  padding: 26px 20px;
+  border-top: 1px solid rgba(233, 184, 114, 0.35);
+  border-bottom: 1px solid rgba(233, 184, 114, 0.35);
+}
+.lectura .epigrafe p {
+  font-style: italic;
+  text-align: center;
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  color: var(--texto);
+  margin: 0 0 10px;
+}
+.lectura .epigrafe p::first-letter { float: none; font-size: inherit; padding: 0; color: inherit; }
+.lectura .epigrafe cite { font-style: normal; font-size: 0.9rem; color: var(--acento); letter-spacing: 0.04em; }
