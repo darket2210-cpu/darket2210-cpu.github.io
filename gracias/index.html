@@ -6,10 +6,9 @@
   <title>Gracias · Edward León Bustamante</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0d0b09">
-  <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=11">
+  <link rel="stylesheet" href="../styles.css?v=12">
 </head>
 <body>
   <header class="barra">
@@ -20,23 +19,96 @@
       <a href="../libro/">Libro</a>
     </nav>
   </header>
-  <section class="portada portada--proyecto">
+
+  <section class="portada portada--proyecto" style="min-height:auto;padding-top:130px;padding-bottom:30px">
     <div class="halo halo--1" aria-hidden="true"></div>
-    <div class="revelar">
+    <div>
       <p class="etiqueta">Mensaje recibido</p>
       <h1>¡Gracias<em>!</em></h1>
-      <p class="portada__alias" id="texto">Recibí tu mensaje. Te responderé muy pronto.</p>
-      <div class="acciones">
-        <a class="btn btn--lleno" id="volver" href="../">Volver al inicio</a>
-      </div>
+      <p class="portada__alias" id="texto">Recibí tu mensaje. Te escribiré muy pronto a tu correo.</p>
     </div>
   </section>
+
+  <main>
+    <!-- Bloque de aporte voluntario: el contenido cambia según venga del libro o de POMSIE -->
+    <section class="aporte" id="aporte" hidden>
+      <img src="../yape-qr.jpg" alt="Código QR de Yape a nombre de Edward Leon Bustamante" width="560" height="689">
+      <div>
+        <p class="monto" id="monto"></p>
+        <h2 id="titulo"></h2>
+        <p id="intro"></p>
+        <div class="niveles">
+          <div>
+            <h4>Sin aporte</h4>
+            <ul id="sin"></ul>
+          </div>
+          <div class="con-aporte">
+            <h4>Con aporte</h4>
+            <ul id="con"></ul>
+          </div>
+        </div>
+        <p>Yapea al <span class="numero-yape">991 437 120</span> (Edward Leon Bustamante) o escanea el QR, y envíame la captura para activar tu acceso:</p>
+        <div class="acciones">
+          <a class="btn btn--whatsapp btn--chico" id="wa" href="#" target="_blank" rel="noopener">Enviar captura por WhatsApp</a>
+          <a class="btn btn--borde btn--chico" id="mail" href="#">Enviar captura por correo</a>
+        </div>
+        <p class="condicion" id="condicion"></p>
+      </div>
+    </section>
+
+    <div class="acciones" style="justify-content:center;margin-bottom:70px">
+      <a class="btn btn--borde" id="volver" href="../">Volver al inicio</a>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__nombre">Edward León Bustamante <span>· NERST</span></p>
+    <p>Perú · © 2026</p>
+  </footer>
+
   <script>
     var de = new URLSearchParams(location.search).get("de");
-    var t = document.getElementById("texto"), v = document.getElementById("volver");
-    if (de === "libro") { t.textContent = "Ya estás suscrito. Te escribiré cada vez que publique un nuevo capítulo de «Cuando la noche se vuelve día»."; v.href = "../libro/"; v.textContent = "Volver al libro"; }
-    if (de === "pomsie") { t.textContent = "Recibí tu solicitud sobre POMSIE. Te contactaré para la demo y te sumaré a las actualizaciones mensuales del proyecto."; v.href = "../pomsie/"; v.textContent = "Volver a POMSIE"; }
+    var $ = function (id) { return document.getElementById(id); };
+    var lista = function (id, items) { $(id).innerHTML = items.map(function (t) { return "<li>" + t + "</li>"; }).join(""); };
+    var datos = {
+      libro: {
+        texto: "Ya estás suscrito a «Cuando la noche se vuelve día». Te llegará un correo de confirmación.",
+        monto: "Aporte voluntario · desde S/ 10",
+        titulo: "¿Quieres apoyar la historia?",
+        intro: "El libro se escribe y publica capítulo a capítulo. Tu aporte me permite seguir escribiendo y te da acceso completo y rápido.",
+        sin: ["Avisos ocasionales de nuevos capítulos", "Adelantos y fragmentos seleccionados", "Acceso a capítulos completos con demora"],
+        con: ["Cada capítulo completo apenas se publica", "Entrega semanal directo a tu correo", "Tu nombre en los agradecimientos del libro, si lo deseas"],
+        asunto: "Aporte libro - Cuando la noche se vuelve día",
+        wa: "Hola Edward, hice mi aporte para el libro «Cuando la noche se vuelve día». Te envío la captura. Mi correo es: ",
+        condicion: "Importante: suscribirse es gratis, pero sin aporte las actualizaciones del libro son limitadas. La entrega completa y semanal se activa de forma rápida solo para quienes contribuyen, una vez que recibo la captura.",
+        volver: ["../libro/", "Volver al libro"]
+      },
+      pomsie: {
+        texto: "Recibí tu solicitud sobre POMSIE. Te llegará un correo de confirmación y te contactaré para coordinar.",
+        monto: "Colaboración · desde S/ 50",
+        titulo: "¿Quieres colaborar con POMSIE?",
+        intro: "POMSIE es un desarrollo independiente de NERST. Tu colaboración financia nuevas funciones y te da acceso prioritario a la evolución del proyecto.",
+        sin: ["Novedades generales del proyecto, ocasionales", "Respuesta a tu solicitud de información", "Demo para empresas, según disponibilidad"],
+        con: ["Demo prioritaria y acompañamiento directo", "Actualizaciones mensuales completas del proyecto", "Acceso anticipado a nuevas versiones y voz en las próximas funciones"],
+        asunto: "Colaboracion POMSIE",
+        wa: "Hola Edward, hice mi colaboración para POMSIE. Te envío la captura. Mi correo es: ",
+        condicion: "Importante: escribir y pedir información es gratis, pero sin colaboración las actualizaciones de POMSIE son limitadas. La demo prioritaria y las actualizaciones mensuales completas se activan de forma rápida solo para quienes colaboran, una vez que recibo la captura.",
+        volver: ["../pomsie/", "Volver a POMSIE"]
+      }
+    };
+    var d = datos[de];
+    if (d) {
+      $("texto").textContent = d.texto;
+      $("monto").textContent = d.monto;
+      $("titulo").textContent = d.titulo;
+      $("intro").textContent = d.intro;
+      lista("sin", d.sin); lista("con", d.con);
+      $("wa").href = "https://wa.me/51991437120?text=" + encodeURIComponent(d.wa);
+      $("mail").href = "mailto:eduard.sac@gmail.com?subject=" + encodeURIComponent(d.asunto) + "&body=" + encodeURIComponent("Adjunto la captura de mi aporte.\n\nNombre:\nCorreo:");
+      $("condicion").textContent = d.condicion;
+      $("volver").href = d.volver[0]; $("volver").textContent = d.volver[1];
+      $("aporte").hidden = false;
+    }
   </script>
-  <script src="../main.js?v=9" defer></script>
 </body>
 </html>
