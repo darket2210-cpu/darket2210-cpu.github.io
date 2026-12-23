@@ -926,3 +926,8 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 .lanzamiento__texto span { color: var(--suave); font-size: 0.9rem; }
 .lanzamiento__texto em { color: var(--acento); font-family: var(--serif); font-size: 0.98rem; }
 @media (max-width: 520px) { .lanzamiento { grid-template-columns: 105px 1fr; gap: 14px; } .lanzamiento__texto strong { font-size: 1.1rem; } }
+
+/* Enlaces a todas las paginas en el pie (ayuda a Google a entender la estructura) */
+.pie__enlaces { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 14px; }
+.pie__enlaces a { color: var(--suave); text-decoration: none; font-size: 0.85rem; }
+.pie__enlaces a:hover { color: var(--acento); }
