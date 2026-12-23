@@ -896,3 +896,33 @@ h2 .sub { font-style: italic; font-weight: 500; color: var(--suave); }
 }
 .lectura .epigrafe p::first-letter { float: none; font-size: inherit; padding: 0; color: inherit; }
 .lectura .epigrafe cite { font-style: normal; font-size: 0.9rem; color: var(--acento); letter-spacing: 0.04em; }
+
+/* Último lanzamiento musical */
+.lanzamiento {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  align-items: center;
+  margin: 18px 0 6px;
+  padding: 14px;
+  border: 1px solid var(--borde);
+  border-radius: 20px;
+  background: var(--superficie);
+  color: var(--texto);
+  text-decoration: none;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.lanzamiento:hover { border-color: rgba(233, 184, 114, 0.6); transform: translateY(-2px); }
+.lanzamiento__portada { position: relative; display: block; border-radius: 14px; overflow: hidden; }
+.lanzamiento__portada img { display: block; width: 100%; height: auto; }
+.lanzamiento__play {
+  position: absolute; inset: 0; margin: auto; width: 46px; height: 46px; border-radius: 50%;
+  background: rgba(230, 33, 23, 0.92); display: grid; place-items: center;
+}
+.lanzamiento__play svg { width: 22px; height: 22px; fill: #fff; margin-left: 3px; }
+.lanzamiento__texto { display: grid; gap: 4px; }
+.lanzamiento__texto .etiqueta { justify-self: start; margin-bottom: 4px; }
+.lanzamiento__texto strong { font-family: var(--serif); font-size: 1.35rem; }
+.lanzamiento__texto span { color: var(--suave); font-size: 0.9rem; }
+.lanzamiento__texto em { color: var(--acento); font-family: var(--serif); font-size: 0.98rem; }
+@media (max-width: 520px) { .lanzamiento { grid-template-columns: 105px 1fr; gap: 14px; } .lanzamiento__texto strong { font-size: 1.1rem; } }
